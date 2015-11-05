@@ -1,12 +1,12 @@
 Welcome to the wdalv_config wiki!
 # Terminologies
-* Config: ALV Configuration model
-* Standard Config: Config model defined by application developer in code
-* Wrapper Config: Config model defined using ALV Configurator app
-* Config Variant: Variant of config model defined using ALV configurator which is specified by qualifiers or screen size. This can be used for role based provisioning of configs.ROLE-A see's all the columns. Role-B see's restricted number of columns. 
-* Parent Component: Main component of the business application which makes use of ALV component for showing tabular data
-* ALV Component: SAP standard ALV component which is used by Parent Component 
-* ZALV Component: Component that does the magic of changing the ALV as per wrapper config. Usage of ZALV component is defined in Parent Component. 
+* **Config**: ALV Configuration model
+* **Standard Config**: Config model defined by application developer in code
+* **Wrapper Config**: Config model defined using ALV Configurator app
+* **Config Variant**: Variant of config model defined using ALV configurator which is specified by qualifiers or screen size. This can be used for role based provisioning of configs.ROLE-A see's all the columns. Role-B see's restricted number of columns. 
+* **Parent Component**: Main component of the business application which makes use of ALV component for showing tabular data
+* **ALV Component**: SAP standard ALV component which is used by Parent Component 
+* **ZALV Component**: Component that does the magic of changing the ALV as per wrapper config. Usage of ZALV component is defined in Parent Component. 
 
 ### Supported Features
 1. Configure table settings (IF_SALV_WD_TABLE_SETTINGS)
