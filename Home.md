@@ -18,6 +18,6 @@ Welcome to the wdalv_config wiki!
 6. Delete column via wrapper config
 
 ## Supported ALV Functions
-1. Custom Excel Export: Export only the filtered records, Enhance exported data via function module exit. 
-2. Full Screen Mode: Convert ALV to full screen display where table takes complete hight and width of the available browser area.
-3. Records Counts: Shows record count (respecting filter)
+1. **Custom Excel Export**: Export only the filtered records, Enhance exported data via function module exit. 
+2. **Full Screen Mode**: Convert ALV to full screen display where table takes complete hight and width of the available browser area.
+3. **Records Counts**: Shows record count (respecting filter)
